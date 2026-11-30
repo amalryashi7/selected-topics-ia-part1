@@ -8,4 +8,5 @@ repository setup, branching, merging, rebasing, and history tracking.
 
 ## Notes
 Branching, merging, and rebasing demonstrated.
-# Extra note on main
+# Extra note on main 
+Teammate review and verification completed.
