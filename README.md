@@ -6,3 +6,4 @@ This repository demonstrates version control workflows using Git and GitHub, inc
 ## Structure
 - `src/app.py`: Sample Python application.
 - `.gitignore`: Rules for excluding temporary and sensitive files.
+# Extra note on main
